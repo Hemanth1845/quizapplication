@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Application</title>
+    <link rel="icon" type="image/icon" href="img.jpeg"/>
+    <link rel="stylesheet" href="style.css"/>
+  </head>
+  <body>
+    <div class="container">
+
+      <div class="screen active" id="startscreen">
+        <h1>QUIZ TIME!</h1>
+        <p>welcome to the quiz application</p>
+        <button id="startbtn">Start quiz</button>
+      </div>
+
+      <div class="screen" id="quizscreen">
+        
+          <h2>Question goes here</h2>
+          <div class="quiz-info">
+            <p>Question <span id="current-question">0</span> out of <span id="total-questions">15</span> </p>
+            <p>Score <span id="score">0</span></p>
+          </div>
+          <div class="answer-container" id="answer-container">
+
+          </div>
+
+          <div class="progress-bar">
+            <div class="progress" id="progress">
+          </div>
+      </div>
+      </div>
+
+      <div class="screen" id="resultscreen">
+        <h1>Result screen</h1>
+        <p>You got the score <span id ="final-score">0</span> out of <span id="total-len">15</span></p>
+        <p id="result">hello</p>
+        <button id="restartbtn">Restart quiz</button>
+      </div>
+
+
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
